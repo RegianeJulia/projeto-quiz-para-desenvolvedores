@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+    font-size: 1.25rem;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    margin-top: 150px;
+}
+
+/* card img:first-child */
+/* .card img:nth-child(2) */
+.img {
+    border: 10px solid rgb(255, 0, 234);
+    border-radius: 25%;
+    height: 300px;
+    width: 500px;
+}
+
+.img-1 {
+    rotate: 10deg;
+   
+
+}
+
+.img-2 {
+    rotate: -10deg;
+    
+}
+
+.borda-azul {
+    border-color: blue;
+}
+
+body {
+    background-image: url("/assets/fundo-flores.webp");
+    padding: 1.25rem;
+    background-size: cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: black;
+    font-family: "comec", sans-serif;
+    font-weight: 100vh;
+
+}
+
+header {
+    
+    padding: 2rm;
+    text-align: center;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+main {
+    margin-top: 30px;
+    margin-left: 10px;
+
+}
